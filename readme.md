@@ -1,6 +1,6 @@
 # Mesa de Pedidos — Desafío 
 
-**Diplomatura en IA Engineering · ICARO · UNC · FCEFyN** —  (LangGraph)
+**Curso en IA Engineering · ICARO · UNC · FCEFyN** —  (LangGraph)
 
 Un grafo de LangGraph que procesa los mensajes que los clientes de Ferretería Industrial Andina mandan por WhatsApp o mail. Hace cuatro cosas:
 
